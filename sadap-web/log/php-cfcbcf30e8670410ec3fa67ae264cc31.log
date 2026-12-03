@@ -1,0 +1,7 @@
+[Thu Dec  3 20:44:04 2026] PHP 8.3.6 Development Server (http://localhost:2525) started
+[Thu Dec  3 20:44:39 2026] 127.0.0.1:48954 Accepted
+[Thu Dec  3 20:44:39 2026] 127.0.0.1:48954 [200]: POST /receiver.php
+[Thu Dec  3 20:44:39 2026] 127.0.0.1:48954 Closing
+[Thu Dec  3 20:45:39 2026] 127.0.0.1:60670 Accepted
+[Thu Dec  3 20:45:39 2026] 127.0.0.1:60670 [200]: POST /receiver.php
+[Thu Dec  3 20:45:39 2026] 127.0.0.1:60670 Closing

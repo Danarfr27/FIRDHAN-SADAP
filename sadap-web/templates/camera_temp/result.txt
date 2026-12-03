@@ -1,0 +1,10 @@
+ip : 182.6.46.207 
+os name : Android 
+Version : 10 
+Browser Name : Chrome 
+Get Browser Version : 157.0.0.0 
+Cpu Name : undefined 
+Resolution : 360x800 
+Time Zone : Waktu Indonesia Barat 
+Language :  id 
+Number Of CPU Core :  8

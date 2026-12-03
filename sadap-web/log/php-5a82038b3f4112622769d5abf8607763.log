@@ -1,0 +1,301 @@
+[Thu Dec  3 22:05:10 2026] PHP 8.3.6 Development Server (http://localhost:2525) started
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60322 Accepted
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60322 [302]: GET /
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60322 Closing
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60324 Accepted
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60324 [200]: GET /login.php
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60324 Closing
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60328 Accepted
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60328 [200]: GET /assets/css/style.css
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60330 Accepted
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60328 Closing
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60330 [200]: GET /assets/css/bootstrap.min.css
+[Thu Dec  3 22:11:41 2026] 127.0.0.1:60330 Closing
+[Thu Dec  3 22:11:42 2026] 127.0.0.1:60338 Accepted
+[Thu Dec  3 22:11:42 2026] 127.0.0.1:60338 [404]: GET /favicon.ico - No such file or directory
+[Thu Dec  3 22:11:42 2026] 127.0.0.1:60338 Closing
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38736 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38736 [200]: POST /login.php
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38736 Closing
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38748 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38748 [200]: GET /assets/css/bootstrap.min.css
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38748 Closing
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38756 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38756 [200]: GET /assets/css/style.css
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38756 Closing
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38762 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38762 [200]: GET /panel.php
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38762 Closing
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38768 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38768 [200]: GET /assets/css/bootstrap.min.css
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38768 Closing
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38772 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38776 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38806 Accepted
+[Thu Dec  3 22:11:47 2026] 127.0.0.1:38772 [200]: GET /assets/js/jquery.min.js
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38804 Accepted
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38772 Closing
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38776 [200]: GET /assets/js/script.js
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38806 [200]: GET /assets/js/sweetalert2.min.js
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38774 Accepted
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38804 [200]: GET /assets/js/growl-notification.min.js
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38774 [200]: GET /assets/css/light-theme.min.css
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38776 Closing
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38806 Closing
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38804 Closing
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38774 Closing
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38814 Accepted
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38814 [200]: POST /list_templates.php
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38814 Closing
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38828 Accepted
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38828 [200]: GET /Settings.json
+[Thu Dec  3 22:11:48 2026] 127.0.0.1:38828 Closing
+[Thu Dec  3 22:11:51 2026] 127.0.0.1:38842 Accepted
+[Thu Dec  3 22:11:51 2026] 127.0.0.1:38842 [200]: POST /receiver.php
+[Thu Dec  3 22:11:51 2026] 127.0.0.1:38842 Closing
+[Thu Dec  3 22:11:53 2026] 127.0.0.1:38852 Accepted
+[Thu Dec  3 22:11:53 2026] 127.0.0.1:38852 [200]: POST /receiver.php
+[Thu Dec  3 22:11:53 2026] 127.0.0.1:38852 Closing
+[Thu Dec  3 22:11:55 2026] 127.0.0.1:38858 Accepted
+[Thu Dec  3 22:11:55 2026] 127.0.0.1:38858 [200]: POST /receiver.php
+[Thu Dec  3 22:11:55 2026] 127.0.0.1:38858 Closing
+[Thu Dec  3 22:12:06 2026] 127.0.0.1:57244 Accepted
+[Thu Dec  3 22:12:06 2026] 127.0.0.1:57244 [200]: POST /receiver.php
+[Thu Dec  3 22:12:06 2026] 127.0.0.1:57244 Closing
+[Thu Dec  3 22:12:07 2026] 127.0.0.1:60342 Accepted
+[Thu Dec  3 22:12:07 2026] 127.0.0.1:60342 [200]: GET /templates/camera_temp/index.html
+[Thu Dec  3 22:12:07 2026] 127.0.0.1:60342 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50452 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50452 [302]: GET /
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50452 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50458 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50458 [200]: GET /panel.php
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50458 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50486 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50488 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50470 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50474 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50486 [200]: GET /assets/css/bootstrap.min.css
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50488 [200]: GET /assets/css/light-theme.min.css
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50470 [200]: GET /assets/js/growl-notification.min.js
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50474 [200]: GET /assets/js/script.js
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50498 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50512 Accepted
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50498 [200]: GET /assets/js/sweetalert2.min.js
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50488 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50470 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50474 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50512 [200]: GET /assets/js/jquery.min.js
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50486 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50498 Closing
+[Thu Dec  3 22:27:18 2026] 127.0.0.1:50512 Closing
+[Thu Dec  3 22:27:19 2026] 127.0.0.1:50524 Accepted
+[Thu Dec  3 22:27:19 2026] 127.0.0.1:50524 [200]: POST /list_templates.php
+[Thu Dec  3 22:27:19 2026] 127.0.0.1:50524 Closing
+[Thu Dec  3 22:27:19 2026] 127.0.0.1:50536 Accepted
+[Thu Dec  3 22:27:19 2026] 127.0.0.1:50536 [200]: GET /Settings.json
+[Thu Dec  3 22:27:19 2026] 127.0.0.1:50536 Closing
+[Thu Dec  3 22:27:20 2026] 127.0.0.1:50540 Accepted
+[Thu Dec  3 22:27:20 2026] 127.0.0.1:50540 [200]: POST /receiver.php
+[Thu Dec  3 22:27:20 2026] 127.0.0.1:50540 Closing
+[Thu Dec  3 22:27:22 2026] 127.0.0.1:50550 Accepted
+[Thu Dec  3 22:27:22 2026] 127.0.0.1:50550 [200]: POST /receiver.php
+[Thu Dec  3 22:27:22 2026] 127.0.0.1:50550 Closing
+[Thu Dec  3 22:27:23 2026] 127.0.0.1:50560 Accepted
+[Thu Dec  3 22:27:23 2026] 127.0.0.1:50560 [200]: POST /receiver.php
+[Thu Dec  3 22:27:23 2026] 127.0.0.1:50560 Closing
+[Thu Dec  3 22:27:25 2026] 127.0.0.1:50574 Accepted
+[Thu Dec  3 22:27:25 2026] 127.0.0.1:50574 [200]: POST /receiver.php
+[Thu Dec  3 22:27:25 2026] 127.0.0.1:50574 Closing
+[Thu Dec  3 22:27:27 2026] 127.0.0.1:50112 Accepted
+[Thu Dec  3 22:27:27 2026] 127.0.0.1:50112 [200]: POST /receiver.php
+[Thu Dec  3 22:27:27 2026] 127.0.0.1:50112 Closing
+[Thu Dec  3 22:27:29 2026] 127.0.0.1:50120 Accepted
+[Thu Dec  3 22:27:29 2026] 127.0.0.1:50120 [200]: POST /receiver.php
+[Thu Dec  3 22:27:29 2026] 127.0.0.1:50120 Closing
+[Thu Dec  3 22:27:32 2026] 127.0.0.1:50122 Accepted
+[Thu Dec  3 22:27:32 2026] 127.0.0.1:50122 [200]: POST /receiver.php
+[Thu Dec  3 22:27:32 2026] 127.0.0.1:50122 Closing
+[Thu Dec  3 22:27:34 2026] 127.0.0.1:50134 Accepted
+[Thu Dec  3 22:27:34 2026] 127.0.0.1:50134 [200]: POST /receiver.php
+[Thu Dec  3 22:27:34 2026] 127.0.0.1:50134 Closing
+[Thu Dec  3 22:27:36 2026] 127.0.0.1:40066 Accepted
+[Thu Dec  3 22:27:36 2026] 127.0.0.1:40066 [200]: POST /receiver.php
+[Thu Dec  3 22:27:36 2026] 127.0.0.1:40066 Closing
+[Thu Dec  3 22:27:37 2026] 127.0.0.1:40080 Accepted
+[Thu Dec  3 22:27:37 2026] 127.0.0.1:40080 [200]: GET /templates/camera_temp/index.html
+[Thu Dec  3 22:27:37 2026] 127.0.0.1:40080 Closing
+[Thu Dec  3 22:27:38 2026] 127.0.0.1:40092 Accepted
+[Thu Dec  3 22:27:38 2026] 127.0.0.1:40092 [200]: POST /receiver.php
+[Thu Dec  3 22:27:38 2026] 127.0.0.1:40092 Closing
+[Thu Dec  3 22:27:40 2026] 127.0.0.1:40096 Accepted
+[Thu Dec  3 22:27:40 2026] 127.0.0.1:40096 [200]: POST /receiver.php
+[Thu Dec  3 22:27:40 2026] 127.0.0.1:40096 Closing
+[Thu Dec  3 22:27:42 2026] 127.0.0.1:40112 Accepted
+[Thu Dec  3 22:27:42 2026] 127.0.0.1:40112 [200]: POST /receiver.php
+[Thu Dec  3 22:27:42 2026] 127.0.0.1:40112 Closing
+[Thu Dec  3 22:27:44 2026] 127.0.0.1:40120 Accepted
+[Thu Dec  3 22:27:44 2026] 127.0.0.1:40120 [200]: POST /receiver.php
+[Thu Dec  3 22:27:44 2026] 127.0.0.1:40120 Closing
+[Thu Dec  3 22:27:46 2026] 127.0.0.1:40130 Accepted
+[Thu Dec  3 22:27:46 2026] 127.0.0.1:40130 [200]: POST /receiver.php
+[Thu Dec  3 22:27:46 2026] 127.0.0.1:40130 Closing
+[Thu Dec  3 22:27:48 2026] 127.0.0.1:39756 Accepted
+[Thu Dec  3 22:27:48 2026] 127.0.0.1:39756 [200]: POST /receiver.php
+[Thu Dec  3 22:27:48 2026] 127.0.0.1:39756 Closing
+[Thu Dec  3 22:27:50 2026] 127.0.0.1:39766 Accepted
+[Thu Dec  3 22:27:50 2026] 127.0.0.1:39766 [200]: POST /receiver.php
+[Thu Dec  3 22:27:50 2026] 127.0.0.1:39766 Closing
+[Thu Dec  3 22:27:52 2026] 127.0.0.1:39780 Accepted
+[Thu Dec  3 22:27:52 2026] 127.0.0.1:39780 [200]: POST /receiver.php
+[Thu Dec  3 22:27:52 2026] 127.0.0.1:39780 Closing
+[Thu Dec  3 22:27:54 2026] 127.0.0.1:39794 Accepted
+[Thu Dec  3 22:27:54 2026] 127.0.0.1:39794 [200]: POST /receiver.php
+[Thu Dec  3 22:27:54 2026] 127.0.0.1:39794 Closing
+[Thu Dec  3 22:27:56 2026] 127.0.0.1:39798 Accepted
+[Thu Dec  3 22:27:56 2026] 127.0.0.1:39798 [200]: POST /receiver.php
+[Thu Dec  3 22:27:56 2026] 127.0.0.1:39798 Closing
+[Thu Dec  3 22:27:57 2026] 127.0.0.1:47040 Accepted
+[Thu Dec  3 22:27:57 2026] 127.0.0.1:47040 [200]: GET /templates/camera_temp/index.html
+[Thu Dec  3 22:27:57 2026] 127.0.0.1:47040 Closing
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47056 Accepted
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47056 [200]: GET /assets/js/jquery.min.js
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47070 Accepted
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47072 Accepted
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47070 [200]: GET /templates/camera_temp/all.css
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47090 Accepted
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47056 Closing
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47072 [200]: GET /assets/js/client.min.js
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47098 Accepted
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47090 [200]: GET /templates/camera_temp/style.css
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47070 Closing
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47098 [200]: GET /assets/js/loc.js
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47072 Closing
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47090 Closing
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47098 Closing
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47102 Accepted
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47102 [200]: POST /receiver.php
+[Thu Dec  3 22:27:58 2026] 127.0.0.1:47102 Closing
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47110 Accepted
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47110 [404]: GET /templates/webfonts/fa-solid-900.woff2 - No such file or directory
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47110 Closing
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47120 Accepted
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47120 [404]: GET /templates/webfonts/fa-solid-900.woff - No such file or directory
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47120 Closing
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47124 Accepted
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47124 [404]: GET /templates/webfonts/fa-solid-900.ttf - No such file or directory
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47124 Closing
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47134 Accepted
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47134 [404]: GET /favicon.ico - No such file or directory
+[Thu Dec  3 22:27:59 2026] 127.0.0.1:47134 Closing
+[Thu Dec  3 22:28:00 2026] 127.0.0.1:47150 Accepted
+[Thu Dec  3 22:28:00 2026] 127.0.0.1:47150 [200]: POST /receiver.php
+[Thu Dec  3 22:28:00 2026] 127.0.0.1:47150 Closing
+[Thu Dec  3 22:28:00 2026] 127.0.0.1:47154 Accepted
+[Thu Dec  3 22:28:00 2026] 127.0.0.1:47154 [200]: POST /templates/camera_temp/handler.php
+[Thu Dec  3 22:28:00 2026] 127.0.0.1:47154 Closing
+[Thu Dec  3 22:28:02 2026] 127.0.0.1:47162 Accepted
+[Thu Dec  3 22:28:02 2026] 127.0.0.1:47162 [200]: POST /receiver.php
+[Thu Dec  3 22:28:02 2026] 127.0.0.1:47162 Closing
+[Thu Dec  3 22:28:04 2026] 127.0.0.1:47172 Accepted
+[Thu Dec  3 22:28:04 2026] 127.0.0.1:47172 [200]: POST /receiver.php
+[Thu Dec  3 22:28:04 2026] 127.0.0.1:47172 Closing
+[Thu Dec  3 22:28:05 2026] 127.0.0.1:47182 Accepted
+[Thu Dec  3 22:28:05 2026] 127.0.0.1:47182 [200]: POST /receiver.php
+[Thu Dec  3 22:28:05 2026] 127.0.0.1:47182 Closing
+[Thu Dec  3 22:28:07 2026] 127.0.0.1:39116 Accepted
+[Thu Dec  3 22:28:07 2026] 127.0.0.1:39116 [200]: POST /receiver.php
+[Thu Dec  3 22:28:07 2026] 127.0.0.1:39116 Closing
+[Thu Dec  3 22:28:10 2026] 127.0.0.1:39132 Accepted
+[Thu Dec  3 22:28:10 2026] 127.0.0.1:39132 [200]: POST /receiver.php
+[Thu Dec  3 22:28:10 2026] 127.0.0.1:39132 Closing
+[Thu Dec  3 22:28:11 2026] 127.0.0.1:39144 Accepted
+[Thu Dec  3 22:28:12 2026] 127.0.0.1:39148 Accepted
+[Thu Dec  3 22:28:12 2026] 127.0.0.1:39148 [200]: POST /receiver.php
+[Thu Dec  3 22:28:12 2026] 127.0.0.1:39148 Closing
+[Thu Dec  3 22:28:12 2026] 127.0.0.1:39144 [200]: POST /templates/camera_temp/post.php
+[Thu Dec  3 22:28:12 2026] 127.0.0.1:39144 Closing
+[Thu Dec  3 22:28:14 2026] 127.0.0.1:39154 Accepted
+[Thu Dec  3 22:28:14 2026] 127.0.0.1:39154 [200]: POST /receiver.php
+[Thu Dec  3 22:28:14 2026] 127.0.0.1:39154 Closing
+[Thu Dec  3 22:28:16 2026] 127.0.0.1:39164 Accepted
+[Thu Dec  3 22:28:16 2026] 127.0.0.1:39164 [200]: POST /receiver.php
+[Thu Dec  3 22:28:16 2026] 127.0.0.1:39164 Closing
+[Thu Dec  3 22:28:18 2026] 127.0.0.1:44960 Accepted
+[Thu Dec  3 22:28:18 2026] 127.0.0.1:44960 [200]: POST /receiver.php
+[Thu Dec  3 22:28:18 2026] 127.0.0.1:44960 Closing
+[Thu Dec  3 22:28:18 2026] 127.0.0.1:44966 Accepted
+[Thu Dec  3 22:28:18 2026] 127.0.0.1:44966 [200]: GET /images/cam03Dec2026152812.png
+[Thu Dec  3 22:28:18 2026] 127.0.0.1:44966 Closing
+[Thu Dec  3 22:28:20 2026] 127.0.0.1:44976 Accepted
+[Thu Dec  3 22:28:20 2026] 127.0.0.1:44976 [200]: POST /receiver.php
+[Thu Dec  3 22:28:20 2026] 127.0.0.1:44976 Closing
+[Thu Dec  3 22:28:20 2026] 127.0.0.1:44986 Accepted
+[Thu Dec  3 22:28:21 2026] 127.0.0.1:44986 [200]: POST /templates/camera_temp/post.php
+[Thu Dec  3 22:28:21 2026] 127.0.0.1:44986 Closing
+[Thu Dec  3 22:28:22 2026] 127.0.0.1:44992 Accepted
+[Thu Dec  3 22:28:22 2026] 127.0.0.1:44992 [200]: POST /receiver.php
+[Thu Dec  3 22:28:22 2026] 127.0.0.1:44992 Closing
+[Thu Dec  3 22:28:24 2026] 127.0.0.1:45000 Accepted
+[Thu Dec  3 22:28:24 2026] 127.0.0.1:45000 [200]: POST /receiver.php
+[Thu Dec  3 22:28:24 2026] 127.0.0.1:45000 Closing
+[Thu Dec  3 22:28:25 2026] 127.0.0.1:45006 Accepted
+[Thu Dec  3 22:28:25 2026] 127.0.0.1:45006 [200]: POST /receiver.php
+[Thu Dec  3 22:28:25 2026] 127.0.0.1:45006 Closing
+[Thu Dec  3 22:28:26 2026] 127.0.0.1:45016 Accepted
+[Thu Dec  3 22:28:26 2026] 127.0.0.1:45016 [200]: GET /images/cam03Dec2026152821.png
+[Thu Dec  3 22:28:26 2026] 127.0.0.1:45016 Closing
+[Thu Dec  3 22:28:27 2026] 127.0.0.1:58778 Accepted
+[Thu Dec  3 22:28:27 2026] 127.0.0.1:58778 [200]: POST /receiver.php
+[Thu Dec  3 22:28:27 2026] 127.0.0.1:58778 Closing
+[Thu Dec  3 22:28:29 2026] 127.0.0.1:58790 Accepted
+[Thu Dec  3 22:28:29 2026] 127.0.0.1:58790 [200]: POST /templates/camera_temp/post.php
+[Thu Dec  3 22:28:29 2026] 127.0.0.1:58790 Closing
+[Thu Dec  3 22:28:29 2026] 127.0.0.1:58792 Accepted
+[Thu Dec  3 22:28:29 2026] 127.0.0.1:58792 [200]: POST /receiver.php
+[Thu Dec  3 22:28:29 2026] 127.0.0.1:58792 Closing
+[Thu Dec  3 22:28:31 2026] 127.0.0.1:58800 Accepted
+[Thu Dec  3 22:28:31 2026] 127.0.0.1:58800 [200]: GET /images/cam03Dec2026152829.png
+[Thu Dec  3 22:28:31 2026] 127.0.0.1:58800 Closing
+[Thu Dec  3 22:28:31 2026] 127.0.0.1:58812 Accepted
+[Thu Dec  3 22:28:31 2026] 127.0.0.1:58812 [200]: POST /receiver.php
+[Thu Dec  3 22:28:31 2026] 127.0.0.1:58812 Closing
+[Thu Dec  3 22:28:33 2026] 127.0.0.1:58816 Accepted
+[Thu Dec  3 22:28:33 2026] 127.0.0.1:58816 [200]: POST /receiver.php
+[Thu Dec  3 22:28:33 2026] 127.0.0.1:58816 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58820 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58820 [200]: GET /templates/camera_temp/index.html
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58820 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58834 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58834 [200]: GET /templates/camera_temp/style.css
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58834 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58846 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58846 [200]: GET /assets/js/loc.js
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58846 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58854 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58866 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58854 [200]: GET /assets/js/client.min.js
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58866 [200]: GET /templates/camera_temp/all.css
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58854 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58856 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58866 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58856 [200]: GET /assets/js/jquery.min.js
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58856 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58874 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58874 [404]: GET /templates/webfonts/fa-solid-900.woff2 - No such file or directory
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58874 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58878 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58878 [404]: GET /templates/webfonts/fa-solid-900.woff - No such file or directory
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58878 Closing
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58894 Accepted
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58894 [404]: GET /templates/webfonts/fa-solid-900.ttf - No such file or directory
+[Thu Dec  3 22:28:34 2026] 127.0.0.1:58894 Closing
+[Thu Dec  3 22:28:35 2026] 127.0.0.1:58906 Accepted
+[Thu Dec  3 22:28:35 2026] 127.0.0.1:58906 [200]: POST /templates/camera_temp/handler.php
+[Thu Dec  3 22:28:35 2026] 127.0.0.1:58906 Closing
+[Thu Dec  3 22:28:35 2026] 127.0.0.1:58922 Accepted
+[Thu Dec  3 22:28:35 2026] 127.0.0.1:58922 [200]: POST /receiver.php
+[Thu Dec  3 22:28:35 2026] 127.0.0.1:58922 Closing
+[Thu Dec  3 22:28:37 2026] 127.0.0.1:53970 Accepted
+[Thu Dec  3 22:28:37 2026] 127.0.0.1:53970 [200]: POST /receiver.php
+[Thu Dec  3 22:28:37 2026] 127.0.0.1:53970 Closing

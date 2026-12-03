@@ -1,0 +1,277 @@
+[Thu Dec  3 22:43:54 2026] PHP 8.3.6 Development Server (http://localhost:2525) started
+[Thu Dec  3 22:44:21 2026] 127.0.0.1:45090 Accepted
+[Thu Dec  3 22:44:21 2026] 127.0.0.1:45090 [302]: GET /
+[Thu Dec  3 22:44:21 2026] 127.0.0.1:45090 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45092 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45092 [200]: GET /panel.php
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45092 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45100 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45100 [200]: GET /assets/css/bootstrap.min.css
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45100 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45102 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45104 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45134 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45146 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45128 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45104 [200]: GET /assets/js/jquery.min.js
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45134 [200]: GET /assets/js/script.js
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45146 [200]: GET /assets/css/light-theme.min.css
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45102 [200]: GET /assets/js/sweetalert2.min.js
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45128 [200]: GET /assets/js/growl-notification.min.js
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45104 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45134 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45146 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45102 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45128 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45154 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45154 [200]: GET /Settings.json
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45154 Closing
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45158 Accepted
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45158 [200]: POST /list_templates.php
+[Thu Dec  3 22:44:22 2026] 127.0.0.1:45158 Closing
+[Thu Dec  3 22:44:25 2026] 127.0.0.1:45164 Accepted
+[Thu Dec  3 22:44:25 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:25 2026] 127.0.0.1:45164 [200]: POST /receiver.php
+[Thu Dec  3 22:44:25 2026] 127.0.0.1:45164 Closing
+[Thu Dec  3 22:44:27 2026] 127.0.0.1:45174 Accepted
+[Thu Dec  3 22:44:27 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:27 2026] 127.0.0.1:45174 [200]: POST /receiver.php
+[Thu Dec  3 22:44:27 2026] 127.0.0.1:45174 Closing
+[Thu Dec  3 22:44:30 2026] 127.0.0.1:53004 Accepted
+[Thu Dec  3 22:44:30 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:30 2026] 127.0.0.1:53004 [200]: POST /receiver.php
+[Thu Dec  3 22:44:30 2026] 127.0.0.1:53004 Closing
+[Thu Dec  3 22:44:32 2026] 127.0.0.1:53012 Accepted
+[Thu Dec  3 22:44:32 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:32 2026] 127.0.0.1:53012 [200]: POST /receiver.php
+[Thu Dec  3 22:44:32 2026] 127.0.0.1:53012 Closing
+[Thu Dec  3 22:44:32 2026] 127.0.0.1:53028 Accepted
+[Thu Dec  3 22:44:32 2026] 127.0.0.1:53028 [200]: GET /templates/camera_temp/index.html
+[Thu Dec  3 22:44:32 2026] 127.0.0.1:53028 Closing
+[Thu Dec  3 22:44:34 2026] 127.0.0.1:53042 Accepted
+[Thu Dec  3 22:44:34 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:34 2026] 127.0.0.1:53042 [200]: POST /receiver.php
+[Thu Dec  3 22:44:34 2026] 127.0.0.1:53042 Closing
+[Thu Dec  3 22:44:36 2026] 127.0.0.1:53046 Accepted
+[Thu Dec  3 22:44:36 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:36 2026] 127.0.0.1:53046 [200]: POST /receiver.php
+[Thu Dec  3 22:44:36 2026] 127.0.0.1:53046 Closing
+[Thu Dec  3 22:44:38 2026] 127.0.0.1:53052 Accepted
+[Thu Dec  3 22:44:38 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:38 2026] 127.0.0.1:53052 [200]: POST /receiver.php
+[Thu Dec  3 22:44:38 2026] 127.0.0.1:53052 Closing
+[Thu Dec  3 22:44:39 2026] 127.0.0.1:53546 Accepted
+[Thu Dec  3 22:44:39 2026] 127.0.0.1:53546 [200]: GET /templates/camera_temp/index.html
+[Thu Dec  3 22:44:39 2026] 127.0.0.1:53546 Closing
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53554 Accepted
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53554 [200]: GET /templates/camera_temp/style.css
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53558 Accepted
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53564 Accepted
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53554 Closing
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53572 Accepted
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53586 Accepted
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53586 [200]: GET /templates/camera_temp/all.css
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53572 [200]: GET /assets/js/client.min.js
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53586 Closing
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53558 [200]: GET /assets/js/jquery.min.js
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53564 [200]: GET /assets/js/loc.js
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53572 Closing
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53558 Closing
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53564 Closing
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53594 Accepted
+[Thu Dec  3 22:44:40 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53594 [200]: POST /receiver.php
+[Thu Dec  3 22:44:40 2026] 127.0.0.1:53594 Closing
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53598 Accepted
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53598 [404]: GET /templates/webfonts/fa-solid-900.woff2 - No such file or directory
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53598 Closing
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53614 Accepted
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53614 [404]: GET /templates/webfonts/fa-solid-900.woff - No such file or directory
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53614 Closing
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53618 Accepted
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53618 [404]: GET /templates/webfonts/fa-solid-900.ttf - No such file or directory
+[Thu Dec  3 22:44:41 2026] 127.0.0.1:53618 Closing
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53626 Accepted
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53626 [404]: GET /favicon.ico - No such file or directory
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53626 Closing
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53632 Accepted
+[Thu Dec  3 22:44:42 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53632 [200]: POST /receiver.php
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53632 Closing
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53646 Accepted
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53646 [200]: POST /templates/camera_temp/handler.php
+[Thu Dec  3 22:44:42 2026] 127.0.0.1:53646 Closing
+[Thu Dec  3 22:44:44 2026] 127.0.0.1:53656 Accepted
+[Thu Dec  3 22:44:44 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:44 2026] 127.0.0.1:53656 [200]: POST /receiver.php
+[Thu Dec  3 22:44:44 2026] 127.0.0.1:53656 Closing
+[Thu Dec  3 22:44:46 2026] 127.0.0.1:53664 Accepted
+[Thu Dec  3 22:44:46 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:46 2026] 127.0.0.1:53664 [200]: POST /receiver.php
+[Thu Dec  3 22:44:46 2026] 127.0.0.1:53664 Closing
+[Thu Dec  3 22:44:48 2026] 127.0.0.1:53668 Accepted
+[Thu Dec  3 22:44:48 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:48 2026] 127.0.0.1:53668 [200]: POST /receiver.php
+[Thu Dec  3 22:44:48 2026] 127.0.0.1:53668 Closing
+[Thu Dec  3 22:44:50 2026] 127.0.0.1:46900 Accepted
+[Thu Dec  3 22:44:50 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:50 2026] 127.0.0.1:46900 [200]: POST /receiver.php
+[Thu Dec  3 22:44:50 2026] 127.0.0.1:46900 Closing
+[Thu Dec  3 22:44:52 2026] 127.0.0.1:46910 Accepted
+[Thu Dec  3 22:44:52 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:52 2026] 127.0.0.1:46910 [200]: POST /receiver.php
+[Thu Dec  3 22:44:52 2026] 127.0.0.1:46910 Closing
+[Thu Dec  3 22:44:54 2026] 127.0.0.1:46912 Accepted
+[Thu Dec  3 22:44:54 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:54 2026] 127.0.0.1:46912 [200]: POST /receiver.php
+[Thu Dec  3 22:44:54 2026] 127.0.0.1:46912 Closing
+[Thu Dec  3 22:44:54 2026] 127.0.0.1:46922 Accepted
+[Thu Dec  3 22:44:55 2026] 127.0.0.1:46922 [200]: POST /templates/camera_temp/post.php
+[Thu Dec  3 22:44:55 2026] 127.0.0.1:46922 Closing
+[Thu Dec  3 22:44:56 2026] 127.0.0.1:46936 Accepted
+[Thu Dec  3 22:44:56 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:56 2026] 127.0.0.1:46936 [200]: POST /receiver.php
+[Thu Dec  3 22:44:56 2026] 127.0.0.1:46936 Closing
+[Thu Dec  3 22:44:57 2026] 127.0.0.1:46950 Accepted
+[Thu Dec  3 22:44:57 2026] 127.0.0.1:46950 [200]: GET /images/cam03Dec2026154455.png
+[Thu Dec  3 22:44:57 2026] 127.0.0.1:46950 Closing
+[Thu Dec  3 22:44:58 2026] 127.0.0.1:46964 Accepted
+[Thu Dec  3 22:44:58 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:44:58 2026] 127.0.0.1:46964 [200]: POST /receiver.php
+[Thu Dec  3 22:44:58 2026] 127.0.0.1:46964 Closing
+[Thu Dec  3 22:45:00 2026] 127.0.0.1:33348 Accepted
+[Thu Dec  3 22:45:00 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:00 2026] 127.0.0.1:33348 [200]: POST /receiver.php
+[Thu Dec  3 22:45:00 2026] 127.0.0.1:33348 Closing
+[Thu Dec  3 22:45:01 2026] 127.0.0.1:33350 Accepted
+[Thu Dec  3 22:45:01 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:01 2026] 127.0.0.1:33350 [200]: POST /receiver.php
+[Thu Dec  3 22:45:01 2026] 127.0.0.1:33350 Closing
+[Thu Dec  3 22:45:03 2026] 127.0.0.1:33364 Accepted
+[Thu Dec  3 22:45:03 2026] 127.0.0.1:33364 [200]: POST /templates/camera_temp/post.php
+[Thu Dec  3 22:45:03 2026] 127.0.0.1:33364 Closing
+[Thu Dec  3 22:45:03 2026] 127.0.0.1:33366 Accepted
+[Thu Dec  3 22:45:03 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:03 2026] 127.0.0.1:33366 [200]: POST /receiver.php
+[Thu Dec  3 22:45:03 2026] 127.0.0.1:33366 Closing
+[Thu Dec  3 22:45:05 2026] 127.0.0.1:33380 Accepted
+[Thu Dec  3 22:45:05 2026] 127.0.0.1:33380 [200]: GET /images/cam03Dec2026154503.png
+[Thu Dec  3 22:45:05 2026] 127.0.0.1:33380 Closing
+[Thu Dec  3 22:45:05 2026] 127.0.0.1:33390 Accepted
+[Thu Dec  3 22:45:05 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:05 2026] 127.0.0.1:33390 [200]: POST /receiver.php
+[Thu Dec  3 22:45:05 2026] 127.0.0.1:33390 Closing
+[Thu Dec  3 22:45:07 2026] 127.0.0.1:33398 Accepted
+[Thu Dec  3 22:45:07 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:07 2026] 127.0.0.1:33398 [200]: POST /receiver.php
+[Thu Dec  3 22:45:07 2026] 127.0.0.1:33398 Closing
+[Thu Dec  3 22:45:09 2026] 127.0.0.1:52908 Accepted
+[Thu Dec  3 22:45:09 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:09 2026] 127.0.0.1:52908 [200]: POST /receiver.php
+[Thu Dec  3 22:45:09 2026] 127.0.0.1:52908 Closing
+[Thu Dec  3 22:45:11 2026] 127.0.0.1:52912 Accepted
+[Thu Dec  3 22:45:11 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:11 2026] 127.0.0.1:52912 [200]: POST /receiver.php
+[Thu Dec  3 22:45:11 2026] 127.0.0.1:52912 Closing
+[Thu Dec  3 22:45:14 2026] 127.0.0.1:52920 Accepted
+[Thu Dec  3 22:45:14 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:14 2026] 127.0.0.1:52920 [200]: POST /receiver.php
+[Thu Dec  3 22:45:14 2026] 127.0.0.1:52920 Closing
+[Thu Dec  3 22:45:16 2026] 127.0.0.1:52936 Accepted
+[Thu Dec  3 22:45:16 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:16 2026] 127.0.0.1:52936 [200]: POST /receiver.php
+[Thu Dec  3 22:45:16 2026] 127.0.0.1:52936 Closing
+[Thu Dec  3 22:45:18 2026] 127.0.0.1:52944 Accepted
+[Thu Dec  3 22:45:18 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:18 2026] 127.0.0.1:52944 [200]: POST /receiver.php
+[Thu Dec  3 22:45:18 2026] 127.0.0.1:52944 Closing
+[Thu Dec  3 22:45:20 2026] 127.0.0.1:44162 Accepted
+[Thu Dec  3 22:45:20 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:20 2026] 127.0.0.1:44162 [200]: POST /receiver.php
+[Thu Dec  3 22:45:20 2026] 127.0.0.1:44162 Closing
+[Thu Dec  3 22:45:22 2026] 127.0.0.1:44164 Accepted
+[Thu Dec  3 22:45:22 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:22 2026] 127.0.0.1:44164 [200]: POST /receiver.php
+[Thu Dec  3 22:45:22 2026] 127.0.0.1:44164 Closing
+[Thu Dec  3 22:45:24 2026] 127.0.0.1:44176 Accepted
+[Thu Dec  3 22:45:24 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:24 2026] 127.0.0.1:44176 [200]: POST /receiver.php
+[Thu Dec  3 22:45:24 2026] 127.0.0.1:44176 Closing
+[Thu Dec  3 22:45:26 2026] 127.0.0.1:44188 Accepted
+[Thu Dec  3 22:45:26 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:26 2026] 127.0.0.1:44188 [200]: POST /receiver.php
+[Thu Dec  3 22:45:26 2026] 127.0.0.1:44188 Closing
+[Thu Dec  3 22:45:28 2026] 127.0.0.1:44192 Accepted
+[Thu Dec  3 22:45:28 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:28 2026] 127.0.0.1:44192 [200]: POST /receiver.php
+[Thu Dec  3 22:45:28 2026] 127.0.0.1:44192 Closing
+[Thu Dec  3 22:45:29 2026] 127.0.0.1:44196 Accepted
+[Thu Dec  3 22:45:29 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:29 2026] 127.0.0.1:44196 [200]: POST /receiver.php
+[Thu Dec  3 22:45:29 2026] 127.0.0.1:44196 Closing
+[Thu Dec  3 22:45:31 2026] 127.0.0.1:47514 Accepted
+[Thu Dec  3 22:45:31 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:31 2026] 127.0.0.1:47514 [200]: POST /receiver.php
+[Thu Dec  3 22:45:31 2026] 127.0.0.1:47514 Closing
+[Thu Dec  3 22:45:33 2026] 127.0.0.1:47530 Accepted
+[Thu Dec  3 22:45:33 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:33 2026] 127.0.0.1:47530 [200]: POST /receiver.php
+[Thu Dec  3 22:45:33 2026] 127.0.0.1:47530 Closing
+[Thu Dec  3 22:45:35 2026] 127.0.0.1:47540 Accepted
+[Thu Dec  3 22:45:35 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:35 2026] 127.0.0.1:47540 [200]: POST /receiver.php
+[Thu Dec  3 22:45:35 2026] 127.0.0.1:47540 Closing
+[Thu Dec  3 22:45:37 2026] 127.0.0.1:47554 Accepted
+[Thu Dec  3 22:45:37 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:37 2026] 127.0.0.1:47554 [200]: POST /receiver.php
+[Thu Dec  3 22:45:37 2026] 127.0.0.1:47554 Closing
+[Thu Dec  3 22:45:39 2026] 127.0.0.1:47560 Accepted
+[Thu Dec  3 22:45:39 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:39 2026] 127.0.0.1:47560 [200]: POST /receiver.php
+[Thu Dec  3 22:45:39 2026] 127.0.0.1:47560 Closing
+[Thu Dec  3 22:45:41 2026] 127.0.0.1:57210 Accepted
+[Thu Dec  3 22:45:41 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:41 2026] 127.0.0.1:57210 [200]: POST /receiver.php
+[Thu Dec  3 22:45:41 2026] 127.0.0.1:57210 Closing
+[Thu Dec  3 22:45:43 2026] 127.0.0.1:57222 Accepted
+[Thu Dec  3 22:45:43 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:43 2026] 127.0.0.1:57222 [200]: POST /receiver.php
+[Thu Dec  3 22:45:43 2026] 127.0.0.1:57222 Closing
+[Thu Dec  3 22:45:45 2026] 127.0.0.1:57228 Accepted
+[Thu Dec  3 22:45:45 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:45 2026] 127.0.0.1:57228 [200]: POST /receiver.php
+[Thu Dec  3 22:45:45 2026] 127.0.0.1:57228 Closing
+[Thu Dec  3 22:45:48 2026] 127.0.0.1:57242 Accepted
+[Thu Dec  3 22:45:48 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:48 2026] 127.0.0.1:57242 [200]: POST /receiver.php
+[Thu Dec  3 22:45:48 2026] 127.0.0.1:57242 Closing
+[Thu Dec  3 22:45:50 2026] 127.0.0.1:57248 Accepted
+[Thu Dec  3 22:45:50 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:50 2026] 127.0.0.1:57248 [200]: POST /receiver.php
+[Thu Dec  3 22:45:50 2026] 127.0.0.1:57248 Closing
+[Thu Dec  3 22:45:52 2026] 127.0.0.1:38774 Accepted
+[Thu Dec  3 22:45:52 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:52 2026] 127.0.0.1:38774 [200]: POST /receiver.php
+[Thu Dec  3 22:45:52 2026] 127.0.0.1:38774 Closing
+[Thu Dec  3 22:45:54 2026] 127.0.0.1:38782 Accepted
+[Thu Dec  3 22:45:54 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:54 2026] 127.0.0.1:38782 [200]: POST /receiver.php
+[Thu Dec  3 22:45:54 2026] 127.0.0.1:38782 Closing
+[Thu Dec  3 22:45:56 2026] 127.0.0.1:38788 Accepted
+[Thu Dec  3 22:45:56 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:56 2026] 127.0.0.1:38788 [200]: POST /receiver.php
+[Thu Dec  3 22:45:56 2026] 127.0.0.1:38788 Closing
+[Thu Dec  3 22:45:58 2026] 127.0.0.1:38796 Accepted
+[Thu Dec  3 22:45:58 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:45:58 2026] 127.0.0.1:38796 [200]: POST /receiver.php
+[Thu Dec  3 22:45:58 2026] 127.0.0.1:38796 Closing
+[Thu Dec  3 22:46:00 2026] 127.0.0.1:38798 Accepted
+[Thu Dec  3 22:46:00 2026] PHP Warning:  file_get_contents(./templates/wedding/result.txt): Failed to open stream: No such file or directory in /home/dancode/Firdhan-Sadap/sadap-web/receiver.php on line 13
+[Thu Dec  3 22:46:00 2026] 127.0.0.1:38798 [200]: POST /receiver.php
+[Thu Dec  3 22:46:00 2026] 127.0.0.1:38798 Closing
+[Thu Dec  3 22:46:10 2026] 127.0.0.1:33412 Accepted
+[Thu Dec  3 22:46:10 2026] 127.0.0.1:33424 Accepted
+[Thu Dec  3 22:46:10 2026] 127.0.0.1:33424 [404]: GET /favicon.ico - No such file or directory
+[Thu Dec  3 22:46:10 2026] 127.0.0.1:33424 Closing
+[Thu Dec  3 22:46:10 2026] 127.0.0.1:33412 [200]: POST /templates/camera_temp/handler.php
+[Thu Dec  3 22:46:10 2026] 127.0.0.1:33412 Closing
