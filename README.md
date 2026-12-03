@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://github.com/Danarfr27/FIRDHAN-SADAP"><img src=".imgs/1demo.png" alt="Firdhan-Sadap"></a>
+  <a href="https://github.com/Danarfr27/FIRDHAN-SADAP"><img src="[.imgs/1demo.png](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExODM3aHB6Z2t5OXNxdjAxcGlsZXQwZXpyMmNoODFkZzd6bnp4dnJqbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaV9pZCZjdD1n/MCXgiBVDl8QtojG1fU/giphy.gif)" alt="Firdhan-Sadap"></a>
 
 </h1>
 
